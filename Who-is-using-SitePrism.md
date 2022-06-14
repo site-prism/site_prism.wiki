@@ -51,7 +51,7 @@
 
 [![Sharewise](http://oi58.tinypic.com/2mrv2c2.jpg)](http://sharewise.com)
 
-[<img src="http://static.squarespace.com/static/51eef63ae4b089778deccb24/t/522cb69be4b074119b21db97/1375925773732/Betterment.png" width="300"/>](https://www.betterment.com)
+[![Betterment](https://www.betterment.com/hubfs/Graphics/shared-assets/betterment-logo.png)](https://www.betterment.com)
 
 [![Cantiere Creativo](http://i.imgur.com/bJXfPNd.png)](http://cantierecreativo.net)
 
